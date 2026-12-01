@@ -1,5 +1,33 @@
 [
   {
+    "title": "恐竜絶滅の謎を解いたのは、難しい数学ではなかった。｜問題を解く方法を生み出す力",
+    "link": "https://note.com/witty_avocet996/n/nb4593d448a0d",
+    "date": "Tue, 01 Dec 2026 22:01:36 +0900",
+    "image": "https://assets.st-note.com/production/uploads/images/343399258/rectangle_large_type_2_92318fd91145fe57f26e83ef4a39c6b0.jpeg?width=800",
+    "description": "はじめに｜世界を変えた研究は難しい数学を使っていたのか？\nブルーバックス『逆問題の考え方』の史上最大の逆問題を読んだ。"
+  },
+  {
+    "title": "学校では答えを求め、社会では原因を探る。｜社会に出る前に知りたかった「逆問題」",
+    "link": "https://note.com/witty_avocet996/n/n930d5718dcfe",
+    "date": "Tue, 01 Dec 2026 07:46:47 +0900",
+    "image": "https://assets.st-note.com/production/uploads/images/343051484/rectangle_large_type_2_ab0c67a6e65722e21447cc665305fa6a.jpeg?width=800",
+    "description": "はじめに｜社会に出てから気づいた数学のギャップ\n学校では、与えられた条件から答えを求める問題の解き方を学んできた。"
+  },
+  {
+    "title": "知識を広げる一般化と問題を絞る特殊化｜AI時代に身につけたい数学的思考法",
+    "link": "https://note.com/witty_avocet996/n/n51f5819bab5e",
+    "date": "Mon, 30 Nov 2026 21:22:41 +0900",
+    "image": "https://assets.st-note.com/production/uploads/images/342896233/rectangle_large_type_2_d65912c7e0c967cc495ac82ba9b0fd02.jpeg?width=800",
+    "description": "1. はじめに｜正反対に見える二つの思考法\n現在、芳沢光雄氏の『数学の考え方』という本を読んでいる。"
+  },
+  {
+    "title": "映画『デューン　砂の惑星』Part1・Part2感想｜これでPart3をIMAXで観なかったら一生後悔する大傑作",
+    "link": "https://note.com/witty_avocet996/n/n0026573b41ce",
+    "date": "Mon, 30 Nov 2026 20:34:11 +0900",
+    "image": "https://assets.st-note.com/production/uploads/images/342870367/rectangle_large_type_2_c8b502ea92740d2142911a72ba301fb7.jpeg?width=800",
+    "description": "はじめに｜この圧倒的な映像体験は逃せない\n12月に公開される『デューン 砂の惑星 PART3』に向けて、Part1とPart2を鑑賞した。"
+  },
+  {
     "title": "反論する前に、相手が正しい世界を想像してみる。｜背理法から学ぶ柔軟な思考法",
     "link": "https://note.com/witty_avocet996/n/na2ade920325a",
     "date": "Sun, 29 Nov 2026 09:16:11 +0900",
@@ -145,33 +173,5 @@
     "date": "Fri, 06 Nov 2026 23:17:07 +0900",
     "image": "https://assets.st-note.com/production/uploads/images/333029296/rectangle_large_type_2_ff146f4a171da20d7ad108042116308c.jpeg?width=800",
     "description": "※本記事には『ゴジラ-0.0』および『ゴジラ-1.0』のネタバレが含まれます。\nゴジラ映画を観に来たはずなのに、リオレウスが現れた"
-  },
-  {
-    "title": "AI素人が、AIの力を借りてAIを学んでみる。｜社会人の30日間の挑戦",
-    "link": "https://note.com/witty_avocet996/n/nca594bbf5b97",
-    "date": "Wed, 04 Nov 2026 23:24:17 +0900",
-    "image": "https://assets.st-note.com/production/uploads/images/332270669/rectangle_large_type_2_7389be1d558ca65a55661b095da7e86b.jpeg?width=800",
-    "description": "2026年11月は、AIを本格的に勉強する１ヶ月にしようと思う。\nこれまでChatGPTをはじめとする生成AIを日常的に使ってきたものの、その内部で何が起きているのかについては、ほとんど理解していなかった。"
-  },
-  {
-    "title": "巨大なAIを支えていたのは、言葉を分解する小さなアルゴリズムだった",
-    "link": "https://note.com/witty_avocet996/n/n07f597775f0d",
-    "date": "Wed, 04 Nov 2026 01:21:41 +0900",
-    "image": "https://assets.st-note.com/production/uploads/images/331924658/rectangle_large_type_2_3ce29cee380e88e2d4fd77e29b62f396.jpeg?width=800",
-    "description": "AIは文章をそのまま読んでいるわけではない\n大規模言語モデル（LLM）の仕組みを理解するために、『ゼロから作るDeep Learning ⑥ LLM編』を読み始めた。"
-  },
-  {
-    "title": "AIはどうやって賢くなるのか？｜LLMの学習から考える知能と成長",
-    "link": "https://note.com/witty_avocet996/n/n3e8e79ddf6c2",
-    "date": "Mon, 02 Nov 2026 22:26:03 +0900",
-    "image": "https://assets.st-note.com/production/uploads/images/331451808/rectangle_large_type_2_1bec00248c6f164c2568002266e114ae.jpeg?width=800",
-    "description": "はじめに｜LLMを自分で作ってみたくなった\n以前、『大規模言語モデルは新たな知能か』という本を読んだ。"
-  },
-  {
-    "title": "生成AIはなぜ、無数の可能性から「正解」を生み出せるのか？",
-    "link": "https://note.com/witty_avocet996/n/na92e422822c7",
-    "date": "Sun, 01 Nov 2026 22:10:53 +0900",
-    "image": "https://assets.st-note.com/production/uploads/images/331054272/rectangle_large_type_2_7ccdb447374ab4e5abced251323557dd.jpeg?width=800",
-    "description": "生成AIは、なぜ画像を作れるのか？\n近年、生成AIの進化には驚かされるばかりだ。"
   }
 ]
