@@ -1,5 +1,12 @@
 [
   {
+    "title": "難しい問題を解ける問題に分解する。｜数学から学ぶ問題解決の思考法",
+    "link": "https://note.com/witty_avocet996/n/n546920efc33c",
+    "date": "Sat, 05 Dec 2026 19:34:50 +0900",
+    "image": "https://assets.st-note.com/production/uploads/images/345156660/rectangle_large_type_2_06aab8fa86355ab2ba78a4baba963a08.jpeg?width=800",
+    "description": "はじめに｜数学を学ぶ目的が変わってきた\nこれまで私は、問題解決能力を高めるためには、より多くの知識を身につけ、より難しい問題を解けるようになることが重要だと考えていた。"
+  },
+  {
     "title": "「何を伝えるか」から「何を問うか」へ｜仕事をもっと戦略的に進めるためにゲーム理論を学ぶ",
     "link": "https://note.com/witty_avocet996/n/ndc871d4a5048",
     "date": "Thu, 03 Dec 2026 21:16:09 +0900",
@@ -166,12 +173,5 @@
     "date": "Sun, 08 Nov 2026 20:18:55 +0900",
     "image": "https://assets.st-note.com/production/uploads/images/333760962/rectangle_large_type_2_0ade93ec92a53949957e811c9022a5c4.jpeg?width=800",
     "description": "はじめに｜AIは言葉をどうやって扱っているのか？\n11月から始めたAIの学習も、少しずつ進んできた。"
-  },
-  {
-    "title": "AIは使うだけじゃない。LLMの仕組みを学んで見えてきた「作る可能性」",
-    "link": "https://note.com/witty_avocet996/n/nf6adb062f6e1",
-    "date": "Sun, 08 Nov 2026 14:47:38 +0900",
-    "image": "https://assets.st-note.com/production/uploads/images/333636672/rectangle_large_type_2_ac43aff88fe672d8299c36165fc3d091.jpeg?width=800",
-    "description": "はじめに｜AIを使うことと、AIを理解することは違う\n11月から、生成AIについて本格的に学習を始めた。"
   }
 ]
