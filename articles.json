@@ -1,5 +1,12 @@
 [
   {
+    "title": "ピアノ一台で、ここまでできるのか。｜藤井風のグルーヴ感と圧倒的な構成力",
+    "link": "https://note.com/witty_avocet996/n/n5cb3612e5147",
+    "date": "Mon, 07 Dec 2026 00:23:09 +0900",
+    "image": "https://assets.st-note.com/production/uploads/images/345807040/rectangle_large_type_2_32862c15bcdf6fdbe30f635183dcfa9a.jpeg?width=800",
+    "description": "1日に5回も見てしまう藤井風の演奏\n先日、藤井風が東京ドームでピアノリサイタルを開催した。"
+  },
+  {
     "title": "難しい問題を解ける問題に分解する。｜数学から学ぶ問題解決の思考法",
     "link": "https://note.com/witty_avocet996/n/n546920efc33c",
     "date": "Sat, 05 Dec 2026 19:34:50 +0900",
@@ -166,12 +173,5 @@
     "date": "Mon, 09 Nov 2026 08:34:25 +0900",
     "image": "https://assets.st-note.com/production/uploads/images/333926728/rectangle_large_type_2_82b1ce45896261c1b82e6f5d03e1f94c.jpeg?width=800",
     "description": "はじめに｜Attentionを自分で作ってみる\n11月のAI学習も、いよいよLLMの中核技術であるAttentionにたどり着いた。"
-  },
-  {
-    "title": "言葉に座標を与える。｜埋め込み（Embedding）から見えてきたLLMの世界",
-    "link": "https://note.com/witty_avocet996/n/n4fbaa614faa1",
-    "date": "Sun, 08 Nov 2026 20:18:55 +0900",
-    "image": "https://assets.st-note.com/production/uploads/images/333760962/rectangle_large_type_2_0ade93ec92a53949957e811c9022a5c4.jpeg?width=800",
-    "description": "はじめに｜AIは言葉をどうやって扱っているのか？\n11月から始めたAIの学習も、少しずつ進んできた。"
   }
 ]
