@@ -1,5 +1,12 @@
 [
   {
+    "title": "「ゴールから逆算する」だけでは足りない｜ゲーム理論から学ぶ後ろ向き帰納法",
+    "link": "https://note.com/witty_avocet996/n/n0f86d64e9068",
+    "date": "Tue, 08 Dec 2026 22:23:16 +0900",
+    "image": "https://assets.st-note.com/production/uploads/images/346721001/rectangle_large_type_2_819b3d9c771363461616d424d1bafa4b.jpeg?width=800",
+    "description": "「ゴールから逆算して考える」という言葉\n仕事をしていると、ゴールから逆算して考えることが重要だという言葉をよく耳にする。"
+  },
+  {
     "title": "ピアノ一台で、ここまでできるのか。｜藤井風のグルーヴ感と圧倒的な構成力",
     "link": "https://note.com/witty_avocet996/n/n5cb3612e5147",
     "date": "Mon, 07 Dec 2026 00:23:09 +0900",
@@ -166,12 +173,5 @@
     "date": "Tue, 10 Nov 2026 00:00:09 +0900",
     "image": "https://assets.st-note.com/production/uploads/images/334253868/rectangle_large_type_2_7177efcb8074980863e8b7586bd767b4.jpeg?width=800",
     "description": "はじめに｜ついに自作GPTに学習させる\nこれまで『つくりながら学ぶ！LLM 自作入門』を読みながら、大規模言語モデル（LLM）の仕組みを学んできた。"
-  },
-  {
-    "title": "複雑なAIを支えるシンプルな「分岐と統合」｜Attentionを自作して見えた設計思想",
-    "link": "https://note.com/witty_avocet996/n/n791010744b42",
-    "date": "Mon, 09 Nov 2026 08:34:25 +0900",
-    "image": "https://assets.st-note.com/production/uploads/images/333926728/rectangle_large_type_2_82b1ce45896261c1b82e6f5d03e1f94c.jpeg?width=800",
-    "description": "はじめに｜Attentionを自分で作ってみる\n11月のAI学習も、いよいよLLMの中核技術であるAttentionにたどり着いた。"
   }
 ]
