@@ -1,5 +1,12 @@
 [
   {
+    "title": "一貫性のback number、多様性のMrs. GREEN APPLE｜データから読み解く人気の構造",
+    "link": "https://note.com/witty_avocet996/n/n6508406e8f53",
+    "date": "Thu, 10 Dec 2026 23:56:54 +0900",
+    "image": "https://assets.st-note.com/production/uploads/images/347725496/rectangle_large_type_2_71476486bd13fa2b39829c1071003cf6.jpeg?width=800",
+    "description": "Spotifyのランキングを見て感じた違和感\n久しぶりにSpotifyの日本トップ50を見てみた。"
+  },
+  {
     "title": "「ゴールから逆算する」だけでは足りない｜ゲーム理論から学ぶ後ろ向き帰納法",
     "link": "https://note.com/witty_avocet996/n/n0f86d64e9068",
     "date": "Tue, 08 Dec 2026 22:23:16 +0900",
@@ -166,12 +173,5 @@
     "date": "Wed, 11 Nov 2026 00:39:07 +0900",
     "image": "https://assets.st-note.com/production/uploads/images/334656481/rectangle_large_type_2_555bf21c9f39edb98f2805d447fa06c8.jpeg?width=800",
     "description": "はじめに｜賢いAIが仕事をできるとは限らない\n前回までの学習では、GPTのアーキテクチャを構築し、事前学習済みの重みを読み込むことで、自然な文章を生成できるモデルを作った。"
-  },
-  {
-    "title": "同じ構造なのに、中身は別物だった。｜自作GPTの学習で見えたAIの能力の正体",
-    "link": "https://note.com/witty_avocet996/n/n568754ee14dc",
-    "date": "Tue, 10 Nov 2026 00:00:09 +0900",
-    "image": "https://assets.st-note.com/production/uploads/images/334253868/rectangle_large_type_2_7177efcb8074980863e8b7586bd767b4.jpeg?width=800",
-    "description": "はじめに｜ついに自作GPTに学習させる\nこれまで『つくりながら学ぶ！LLM 自作入門』を読みながら、大規模言語モデル（LLM）の仕組みを学んできた。"
   }
 ]
