@@ -1,5 +1,19 @@
 [
   {
+    "title": "自分の中に「創造の辞書」を作る。｜デザインから学ぶものづくりの思考法",
+    "link": "https://note.com/witty_avocet996/n/n45f3a91ecbcc",
+    "date": "Sat, 12 Dec 2026 22:54:57 +0900",
+    "image": "https://assets.st-note.com/production/uploads/images/348687588/rectangle_large_type_2_b377c203da94c354d3f5cd8973eaf538.jpeg?width=800",
+    "description": "はじめに\n最近、私はサウンドメイキングを勉強する中で、複数の要素を組み合わせ、一つのものを作り上げるという考え方に興味を持っている。"
+  },
+  {
+    "title": "利益を最大化しようとしたら、利益が減ってしまった。｜ゲーム理論から学ぶ戦略的思考",
+    "link": "https://note.com/witty_avocet996/n/n1718232c3e3f",
+    "date": "Sat, 12 Dec 2026 16:10:36 +0900",
+    "image": "https://assets.st-note.com/production/uploads/images/348500074/rectangle_large_type_2_9e80002b60ba909e12c7f56c9f919290.jpeg?width=800",
+    "description": "はじめに\n最近、仕事をより戦略的に進められるようになりたいと思い、ゲーム理論について勉強している。"
+  },
+  {
     "title": "一貫性のback number、多様性のMrs. GREEN APPLE｜データから読み解く人気の構造",
     "link": "https://note.com/witty_avocet996/n/n6508406e8f53",
     "date": "Thu, 10 Dec 2026 23:56:54 +0900",
@@ -159,19 +173,5 @@
     "date": "Wed, 11 Nov 2026 16:37:59 +0900",
     "image": "https://assets.st-note.com/production/uploads/images/334865740/rectangle_large_type_2_9a7b65ab054ead62a939d1dd407c8e2f.jpeg?width=800",
     "description": "なぜ今、サイバー攻撃を学ぶのか\n最近、企業へのサイバー攻撃や情報漏えいに関するニュースが多い。"
-  },
-  {
-    "title": "大AI時代の到来｜LLMを自作して見えた、個人がAIを作る未来",
-    "link": "https://note.com/witty_avocet996/n/nb803058df41d",
-    "date": "Wed, 11 Nov 2026 10:50:19 +0900",
-    "image": "https://assets.st-note.com/production/uploads/images/334759466/rectangle_large_type_2_58c430a4d8309e5d248ab972a62ba5e5.jpeg?width=800",
-    "description": "はじめに｜大AI時代がやってきた\n『ONE PIECE』といえば、大海賊時代の話だ。"
-  },
-  {
-    "title": "AIも賢いだけでは仕事ができなかった。｜ファインチューニングで学ぶ知識と実践の違い",
-    "link": "https://note.com/witty_avocet996/n/n76b390ebcd63",
-    "date": "Wed, 11 Nov 2026 00:39:07 +0900",
-    "image": "https://assets.st-note.com/production/uploads/images/334656481/rectangle_large_type_2_555bf21c9f39edb98f2805d447fa06c8.jpeg?width=800",
-    "description": "はじめに｜賢いAIが仕事をできるとは限らない\n前回までの学習では、GPTのアーキテクチャを構築し、事前学習済みの重みを読み込むことで、自然な文章を生成できるモデルを作った。"
   }
 ]
